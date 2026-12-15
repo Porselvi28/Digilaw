@@ -229,11 +229,6 @@ Digilaw/
 
 DigiLaw is a **legal intelligence and organization tool** — not a substitute for professional legal advice. All AI-generated content (analysis, references, action plans) should be verified by a qualified legal professional before relying on it for important decisions.
 
----
-
-## 👥 Team
-
-Built with ❤️ for the purpose of making legal information more accessible.
 
 ---
 
